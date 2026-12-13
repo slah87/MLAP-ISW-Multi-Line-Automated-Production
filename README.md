@@ -36,25 +36,25 @@ Main System Features
 
 2.1 Factory I/O – 3D Industrial Simulation
 
-"Factory I/O 3D Environment" (factory_sim.png)
+"Factory I/O 3D Environment" (./factory_sim.png)
 
 3D simulation of the integrated automated production and storage system.
 
 2.2 SCADA – Supervisory Control Interface
 
-"SCADA Interface" (scada_dashboard.png)
+"SCADA Dashboard" (./scada_dashboard.png)
 
 SCADA interface for monitoring system operation and production status.
 
 2.3 Integrated Factory I/O and SCADA Environment
 
-"Factory I/O and SCADA Integration" (scada_and_factory.jpg)
+"Factory I/O and SCADA Integration" (./scada_and_factory.jpg)
 
 Combined view of the simulated industrial environment and supervisory interface.
 
 2.4 Industrial Monitor V3.3 – Python Monitoring Application
 
-"Industrial Monitor V3.3" (industrial_monitor_v3_3.png)
+"Industrial Monitor V3.3" (./industrial_monitor_v3_3.png)
 
 Custom Python-based application for Factory I/O process monitoring, signal visualization, and data logging.
 
@@ -79,7 +79,7 @@ Safety & Synchronization| Sensor-Based Interlocking, Collision and Stacking Prev
 
 ⚙️ 4. Production System Architecture & Workflow
 
-The production process is organized into coordinated stages:
+The production process is organized into the following coordinated stages:
 
 1. Raw Part Production: Generation and introduction of raw metal parts into the production workflow.
 
@@ -133,7 +133,7 @@ Application Technology Stack
 
 Application Interface
 
-"Industrial Monitor V3.3 Interface" (industrial_monitor_v3_3.png)
+"Industrial Monitor V3.3 Interface" (./industrial_monitor_v3_3.png)
 
 Industrial Monitor V3.3 – Custom-developed monitoring and data acquisition application.
 
@@ -200,17 +200,17 @@ Important distinction: Industrial Monitor V3.3 retrieves process information thr
 
 📑 8. Project Documentation
 
-📄 Full Technical Report:
+Full Technical Report
 
 The complete technical report documents the system design, implementation, control architecture, and project development.
 
-👉 "Download the MLAP-ISW Technical Report (PDF)" (MLAP_ISW_Project_Report.pdf)
+📄 "Download the MLAP-ISW Technical Report (PDF)" (./MLAP_ISW_Project_Report.pdf)
 
 ---
 
 🔒 9. Project Source Files & Intellectual Property
 
-The native Siemens TIA Portal project files (".ap16/.ap18") and original Factory I/O scene files are retained as proprietary project materials and are not included in this public repository.
+The native Siemens TIA Portal project files (".ap16" / ".ap18") and original Factory I/O scene files are retained as proprietary project materials and are not included in this public repository.
 
 The repository provides selected visual outputs, system descriptions, technical documentation, and illustrative code for academic and professional demonstration purposes.
 
@@ -222,17 +222,17 @@ Eng. Salah Al-Mwald
 
 Mechatronics Engineer | Industrial Automation | Control Systems
 
-Technical Interests:
+Technical Interests
 
 - Industrial Automation and Control Systems
 - Siemens PLC Programming
 - SCADA and Industrial Monitoring
 - Embedded Systems and IoT
 
-Contact & Professional Profiles:
+Contact & Professional Profiles
 
-- GitHub: https://github.com/slah87
-- LinkedIn: https://www.linkedin.com/in/salah-al-mwald-a1814b155
+- GitHub: "github.com/slah87" (https://github.com/slah87)
+- LinkedIn: "linkedin.com/in/salah-al-mwald-a1814b155" (https://www.linkedin.com/in/salah-al-mwald-a1814b155)
 - Email: salahalmwald87@gmail.com
 
 ---
